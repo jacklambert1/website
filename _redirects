@@ -1,0 +1,13 @@
+# Clean URLs -> serve the .html files (rewrite, keeps the pretty path in the address bar)
+/home        /index.html      200
+/video       /video.html      200
+/photo       /photo.html      200
+/graphics    /graphics.html   200
+/about       /about.html      200
+
+# Old .html paths -> redirect to the clean URL
+/index.html  /home            301!
+/video.html  /video           301!
+/photo.html  /photo           301!
+/graphics.html /graphics      301!
+/about.html  /about           301!
